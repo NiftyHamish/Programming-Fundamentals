@@ -1,3 +1,7 @@
+#I Bol,edited the file for Github project
+# I added my student number 000981188
+
+
 # Player2.py
 #
 # author: Stephen Adams
